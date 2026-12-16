@@ -3,18 +3,21 @@ layout: default
 title: Mécanique
 parent: Conception
 nav_order: 1
-has_children: true
 ---
 
 # Mécanique
 
-{: .a_supprimer }
-> Vue d'ensemble de la partie mécanique. Le détail de chaque sous-ensemble va dans
-> une sous-page (voir l'exemple **Boîtier**).
-> Voir [Documenter un système mécanique](https://doc.makerspace-amiens.fr/workshops/methodologie-de-projet/tutorials/documenter-systeme-mecanique/).
+Vue d'ensemble de la conception mécanique : pièces, assemblages, matériaux et procédés de fabrication (découpe laser, impression 3D).
 
-{: .a_modifier }
-> Décrivez l'assemblage général : principales pièces, procédés de fabrication
-> (impression 3D, découpe laser…), matériaux.
+[Fichiers de CAO]({{ site.gh_edit_repository }}/tree/main/project/mcad){: .btn }
 
-[📁 Fichiers de CAO]({{ site.gh_edit_repository }}/tree/main/project/mcad){: .btn }
+## Pièces
+
+| Pièce | Rôle | Matériau | Procédé | Fichier |
+|---|---|---|---|---|
+| Base | Support de la catapulte, fixée au plateau | Contreplaqué 5 mm | Découpe laser | à ajouter |
+| à compléter | | | | |
+
+## Choix de conception
+
+Formes, matériaux, assemblage (vis, axes, encoches, tenons), itérations : ce qui n'a pas marché en v1 et ce qui a été modifié.

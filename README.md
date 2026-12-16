@@ -1,17 +1,18 @@
-# Nom du projet
+# Projet Catapulte B1 — Medieval Challenge
 
-> [!IMPORTANT]
-> **À modifier** : ce repo a été créé depuis le template de projet du MakerSpace d'Amiens.
-> Remplacez ce README par la présentation de votre projet.
-> Les guides d'utilisation du template sont sur le
-> [site de documentation du MakerSpace](https://doc.makerspace-amiens.fr/workshops/methodologie-de-projet/).
+Catapulte miniature conçue en binôme (CAO Onshape, découpe laser et impression 3D) dans le cadre du **Medieval Challenge** du MakerSpace d'UniLaSalle Amiens.
 
-Une phrase qui explique ce que fait le projet et pour qui.
-
-- **Documentation :** [site du projet](https://makerspace-amiens.github.io/template-project/) (sources dans [`docs/`](docs/))
-- **Fichiers du projet :** [`project/`](project/) (CAO, électronique, code)
+- **Documentation :** [unstasium.github.io/projet-catapulte-b1](https://unstasium.github.io/projet-catapulte-b1/) (sources dans [`docs/`](docs/))
+- **Fichiers du projet :** [`project/`](project/) (CAO, fichiers d'impression 3D et de découpe laser)
 
 ## Équipe
 
-- Prénom Nom
-- Prénom Nom
+- Eliott ([@unstasium](https://github.com/unstasium))
+- Michael
+
+## Structure du repo
+
+| Dossier | Contenu |
+|---|---|
+| `docs/` | Site de documentation Jekyll (publié sur GitHub Pages) |
+| `project/mcad/` | Fichiers de conception mécanique : export STEP, impression 3D, découpe laser |

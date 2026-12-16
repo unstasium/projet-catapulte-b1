@@ -5,57 +5,38 @@ title: Accueil
 permalink: /
 ---
 
-{: .a_supprimer }
-> Ce site est le **template de documentation** de votre projet. Tout ce qui est
-> marqué « À modifier » est un exemple à remplacer par votre contenu, tout ce qui
-> est marqué « À supprimer » est une consigne à retirer avant le rendu final.
->
-> Le découpage des pages est un **point de départ** : ajoutez, renommez, divisez
-> les pages selon les besoins de votre projet.
->
-> Les guides pour prendre en main ce template sont sur le
-> [site de documentation du MakerSpace](https://doc.makerspace-amiens.fr/workshops/methodologie-de-projet/).
+# Projet Catapulte B1
 
-# Nom du projet
+Bienvenue sur la documentation de notre **catapulte miniature**, réalisée en binôme dans le cadre du **Medieval Challenge** du [MakerSpace d'UniLaSalle Amiens](https://doc.makerspace-amiens.fr/workshops/medieval-challenge/).
 
-{: .a_modifier }
-> Remplacez le titre ci-dessus et le texte ci-dessous par une présentation de votre projet.
-
-Décrivez ici en quelques lignes l'objectif de votre projet. Quel est son but ?
-À qui est-il destiné ? Quel problème cherche-t-il à résoudre ?
+L'objectif : concevoir la catapulte en CAO sous **Onshape**, la fabriquer par **découpe laser** et **impression 3D**, puis la tester et la présenter lors du tournoi final.
 
 [Notre repo GitHub]({{ site.gh_edit_repository }}){: .btn .btn-primary .fs-5 .mb-4 .mb-md-0 .mr-2 }
-[Notre projet sur Onshape](https://cad.onshape.com/){: .btn .fs-5 .mb-4 .mb-md-0 }
+[Le Medieval Challenge](https://doc.makerspace-amiens.fr/workshops/medieval-challenge/concepts/medieval-challenge/informations/?project=medieval-challenge){: .btn .fs-5 .mb-4 .mb-md-0 }
 
-{: .a_modifier }
-> Remplacez le lien du bouton « Onshape » par le lien de partage de votre document.
-> Le bouton « repo GitHub » utilise l'adresse renseignée dans `docs/_config.yml`.
+<!-- Une fois le document Onshape créé, décommenter et remplacer le lien :
+[Notre projet sur Onshape](LIEN_ONSHAPE){: .btn .fs-5 .mb-4 .mb-md-0 }
+-->
 
-## Le projet en 3D
+## Aperçu de l'assemblage
 
-{% include model3d.html src="assets/models/Otto.glb" alt="Modèle 3D du robot Otto" %}
+![Assemblage 3D de la catapulte]({{ '/assets/images/assemblage.png' | relative_url }})
 
-{: .a_modifier }
-> Exportez votre assemblage au format **GLB** (glTF binaire) depuis Onshape
-> (clic droit sur l'onglet de l'assemblage > Exporter), placez-le dans `docs/assets/models/`,
-> remplacez `Otto.glb` ci-dessus par le nom de votre fichier, puis supprimez `Otto.glb`.
-> Gardez le fichier sous **25 Mo**.
+## Le projet en bref
 
-## Poster
+| | |
+|---|---|
+| **Cadre** | Medieval Challenge — MakerSpace UniLaSalle Amiens |
+| **Équipe** | Eliott et Michael (binôme B1) |
+| **Organisation** | 5 séances de projet (15 h) + 1 séance finale de tournoi (3 h) |
+| **Outils** | Onshape (CAO), découpe laser, impression 3D |
 
-![Poster du projet](assets/images/poster.jpg)
+## Contenu de la documentation
 
-{: .a_modifier }
-> Remplacez `docs/assets/images/poster.jpg` par votre poster (image de moins de **2 Mo**).
-
-## Vidéo
-
-<video src="assets/images/intro_amiens.mp4" controls title="Présentation du projet" style="width: 100%;"></video>
-
-{: .a_modifier }
-> Remplacez `docs/assets/images/intro_amiens.mp4` par votre vidéo :
-> - 1 min 30 au format vertical ;
-> - présentation du projet, fonctionnement, vues du prototype, conclusion ;
-> - moins de **25 Mo** (exportez en 720p, par exemple avec HandBrake).
->
-> Voir [Créer le poster et la vidéo de présentation](https://doc.makerspace-amiens.fr/workshops/methodologie-de-projet/tutorials/poster-video-presentation/).
+- [Objectifs du projet]({{ '/objectifs.html' | relative_url }}) : contexte et cahier des charges
+- [Équipe et rôles]({{ '/equipe.html' | relative_url }}) : les membres du binôme
+- [Études et choix techniques]({{ '/etudes.html' | relative_url }}) : recherche de l'existant et décisions
+- [Conception]({{ '/conception/' | relative_url }}) : architecture et conception mécanique
+- [Fabrication et assemblage]({{ '/fabrication/' | relative_url }}) : fichiers et étapes de montage
+- [Tests et résultats]({{ '/tests.html' | relative_url }}) : protocoles et mesures
+- [Journal de bord]({{ '/journal/' | relative_url }}) : suivi des séances
