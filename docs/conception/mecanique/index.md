@@ -10,6 +10,7 @@ has_children: true
 
 Vue d'ensemble de la conception mécanique : pièces, assemblages, matériaux et procédés de fabrication (découpe laser, impression 3D).
 
+[Modèle Onshape](https://cad.onshape.com/documents/105af3b0f56d46b6999a252b){: .btn .btn-primary .mr-2 }
 [Fichiers de CAO]({{ site.gh_edit_repository }}/tree/main/project/mcad){: .btn }
 
 ## Sous-ensembles

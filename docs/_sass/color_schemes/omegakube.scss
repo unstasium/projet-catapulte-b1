@@ -1,0 +1,47 @@
+// =============================================================
+// Schéma de couleurs « Omega Kube » (thème sombre)
+// Inspiré de https://www.omegakube.fr/ : prune profond, accents
+// rose / magenta, textes clairs et bordures en verre dépoli.
+// =============================================================
+
+@import "./color_schemes/dark";
+
+// Palette
+$ok-bg-deep: #1a0f1f;
+$ok-bg-secondary: #251528;
+$ok-bg-tertiary: #2d1b33;
+$ok-accent: #8b3a62;
+$ok-accent-2: #a64d79;
+$ok-accent-light: #c77daa;
+$ok-accent-glow: #d4a5c9;
+$ok-text: #ffffff;
+$ok-text-secondary: #c9b8d0;
+$ok-text-muted: #8a7a91;
+$ok-border: rgba(167, 77, 121, 0.3);
+
+// Variables du thème Just the Docs
+$color-scheme: dark;
+$body-background-color: $ok-bg-deep;
+$body-heading-color: $ok-text;
+$body-text-color: $ok-text-secondary;
+$link-color: $ok-accent-glow;
+$nav-child-link-color: $ok-text-secondary;
+$sidebar-color: $ok-bg-secondary;
+$base-button-color: $ok-bg-tertiary;
+$btn-primary-color: $ok-accent-2;
+$code-background-color: #140c18;
+$code-linenumber-color: $ok-text-secondary;
+$feedback-color: #1c1021;
+$table-background-color: $ok-bg-secondary;
+$search-background-color: $ok-bg-tertiary;
+$search-result-preview-color: $ok-text-secondary;
+$border-color: $ok-border;
+
+// Typographie
+$body-font-family: "Montserrat", system-ui, -apple-system, "Segoe UI", roboto,
+  "Helvetica Neue", arial, sans-serif;
+$mono-font-family: "JetBrains Mono", "SFMono-Regular", menlo, consolas, monospace;
+$content-line-height: 1.7;
+
+// Largeur du contenu (tableaux plus confortables)
+$content-width: 54rem;

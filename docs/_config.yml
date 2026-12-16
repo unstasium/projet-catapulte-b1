@@ -10,6 +10,7 @@ gh_edit_repository: "https://github.com/unstasium/projet-catapulte-b1"
 
 # Thème
 theme: just-the-docs
+color_scheme: omegakube # schéma sombre personnalisé (_sass/color_schemes/omegakube.scss)
 
 # Paramètres optionnels de "Just the Docs"
 just_the_docs:

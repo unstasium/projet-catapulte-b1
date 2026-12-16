@@ -1,0 +1,420 @@
+// =============================================================
+// Styles personnalisés — thème sombre « Omega Kube »
+// Inspiré de https://www.omegakube.fr/
+// =============================================================
+
+$ok-bg-deep: #1a0f1f;
+$ok-bg-secondary: #251528;
+$ok-bg-tertiary: #2d1b33;
+$ok-accent: #8b3a62;
+$ok-accent-2: #a64d79;
+$ok-accent-light: #c77daa;
+$ok-accent-glow: #d4a5c9;
+$ok-text: #ffffff;
+$ok-text-secondary: #c9b8d0;
+$ok-text-muted: #8a7a91;
+$ok-border: rgba(167, 77, 121, 0.3);
+$ok-border-soft: rgba(167, 77, 121, 0.16);
+$ok-card-bg: rgba(37, 21, 40, 0.8);
+
+// -------------------------------------------------------------
+// Fond général avec halos prune / rose
+// -------------------------------------------------------------
+body {
+  background-color: $ok-bg-deep;
+  background-image:
+    radial-gradient(60rem 36rem at 110% -10%, rgba(139, 58, 98, 0.28), transparent 60%),
+    radial-gradient(48rem 34rem at -20% 110%, rgba(166, 77, 121, 0.16), transparent 60%);
+  background-attachment: fixed;
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.65;
+}
+
+::selection {
+  background: $ok-accent-2;
+  color: #fff;
+}
+
+// Barre de défilement
+* {
+  scrollbar-width: thin;
+  scrollbar-color: $ok-accent $ok-bg-deep;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: $ok-bg-deep;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, $ok-accent, $ok-accent-2);
+  border: 2px solid $ok-bg-deep;
+  border-radius: 999px;
+}
+
+// -------------------------------------------------------------
+// Barre latérale
+// -------------------------------------------------------------
+.side-bar {
+  background-color: rgba(28, 16, 32, 0.96);
+  border-right: 1px solid $ok-border;
+  backdrop-filter: blur(12px);
+}
+
+.site-header {
+  border-bottom: 1px solid $ok-border-soft;
+}
+
+.site-title {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: $ok-text !important;
+  background: linear-gradient(120deg, #ffffff 25%, $ok-accent-glow 65%, $ok-accent-light 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+// Liens de navigation
+.nav-list .nav-list-item .nav-list-link {
+  color: $ok-text-secondary;
+  border-radius: 0 4px 4px 0;
+  transition: color 0.2s ease, background 0.2s ease;
+}
+
+.nav-list .nav-list-item .nav-list-link:hover,
+.nav-list .nav-list-item .nav-list-link.active {
+  color: #fff;
+  background-image: linear-gradient(
+    -90deg,
+    rgba(139, 58, 98, 0.45) 0%,
+    rgba(139, 58, 98, 0.18) 70%,
+    rgba(139, 58, 98, 0) 100%
+  );
+}
+
+.nav-list .nav-list-item .nav-list-link.active {
+  font-weight: 700;
+  box-shadow: inset 2px 0 0 $ok-accent-light;
+}
+
+.nav-list .nav-list-item .nav-list-expander {
+  color: $ok-accent-light;
+}
+
+.nav-list .nav-list-item .nav-list-expander:hover {
+  color: $ok-accent-glow;
+  background-image: none;
+}
+
+// Pied de la barre latérale
+.site-footer {
+  color: $ok-text-muted;
+  font-size: 0.72rem;
+  line-height: 1.5;
+}
+
+.site-footer a {
+  color: $ok-accent-light;
+}
+
+// -------------------------------------------------------------
+// En-tête principal et recherche
+// -------------------------------------------------------------
+.main-header {
+  background-color: rgba(26, 15, 31, 0.82);
+  border-bottom: 1px solid $ok-border;
+  backdrop-filter: blur(10px);
+}
+
+.search-input-wrap {
+  background-color: rgba(37, 21, 40, 0.85);
+  border: 1px solid $ok-border;
+  box-shadow: none;
+}
+
+.search-input {
+  color: $ok-text;
+  background-color: transparent;
+}
+
+.search-input::placeholder {
+  color: $ok-text-muted;
+}
+
+.search-label .search-icon {
+  color: $ok-accent-light;
+}
+
+.search-input:focus + .search-label .search-icon {
+  color: $ok-accent-glow;
+}
+
+.search-results {
+  background-color: $ok-bg-secondary;
+  border: 1px solid $ok-border;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+}
+
+.search-result:hover,
+.search-result.active {
+  background-color: rgba(139, 58, 98, 0.35);
+}
+
+.search-result-title {
+  color: $ok-text;
+}
+
+.search-result-previews {
+  color: $ok-text-secondary;
+  border-left-color: $ok-border;
+}
+
+.search-result-highlight {
+  color: $ok-accent-glow;
+}
+
+.search-no-result {
+  color: $ok-text-muted;
+}
+
+// -------------------------------------------------------------
+// Contenu
+// -------------------------------------------------------------
+.breadcrumb-nav-list-item {
+  color: $ok-text-muted;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.breadcrumb-nav-list-item a {
+  color: $ok-accent-light;
+}
+
+.main-content {
+  color: $ok-text-secondary;
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.main-content h1,
+.main-content h2,
+.main-content h3,
+.main-content h4,
+.main-content h5,
+.main-content h6 {
+  color: $ok-text;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.main-content h1 {
+  position: relative;
+  padding-bottom: 0.6rem;
+  margin-bottom: 1.15rem;
+  font-size: 2.1rem;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  border-bottom: 1px solid $ok-border-soft;
+}
+
+.main-content h1::after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 4.5rem;
+  height: 2px;
+  background: linear-gradient(90deg, $ok-accent-2, $ok-accent-light);
+  border-radius: 999px;
+}
+
+.main-content h2 {
+  margin-top: 2.3rem;
+  padding-bottom: 0.4rem;
+  font-size: 1.4rem;
+  border-bottom: 1px solid $ok-border-soft;
+}
+
+.main-content h3 {
+  margin-top: 1.8rem;
+  font-size: 1.1rem;
+  color: $ok-accent-glow;
+}
+
+.main-content h4 {
+  font-size: 0.8rem;
+  color: $ok-accent-light;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.main-content p,
+.main-content li {
+  color: $ok-text-secondary;
+}
+
+.main-content strong {
+  color: #fff;
+}
+
+.main-content main a:not(.btn):not(.anchor-heading) {
+  color: $ok-accent-glow;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(212, 165, 201, 0.35);
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.main-content main a:not(.btn):not(.anchor-heading):hover {
+  color: #fff;
+  border-bottom-color: $ok-accent-light;
+}
+
+.main-content .anchor-heading svg {
+  color: $ok-accent-light;
+}
+
+// Listes de pages enfants (sections)
+.main-content .text-delta {
+  color: $ok-accent-light;
+}
+
+// -------------------------------------------------------------
+// Boutons (dégradé magenta + verre dépoli, comme Omega Kube)
+// -------------------------------------------------------------
+.btn {
+  padding: 0.5em 1.15em;
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  background-color: rgba(45, 27, 51, 0.72);
+  border: 1px solid $ok-border;
+  border-radius: 4px;
+  box-shadow: none;
+  backdrop-filter: blur(10px);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease,
+    background-color 0.25s ease;
+}
+
+.btn:hover {
+  color: #fff;
+  background-color: $ok-bg-tertiary;
+  border-color: $ok-accent-light;
+  box-shadow: 0 4px 20px rgba(139, 58, 98, 0.35);
+  transform: translateY(-1px);
+}
+
+.btn-primary {
+  color: #fff !important;
+  background-color: $ok-accent;
+  background-image: linear-gradient(135deg, $ok-accent, $ok-accent-2);
+  border-color: rgba(212, 165, 201, 0.3);
+  box-shadow: 0 4px 20px rgba(139, 58, 98, 0.4);
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+  color: #fff !important;
+  background-color: $ok-accent-2;
+  background-image: linear-gradient(135deg, $ok-accent-2, $ok-accent-light);
+  box-shadow: 0 6px 26px rgba(166, 77, 121, 0.5);
+}
+
+// -------------------------------------------------------------
+// Tableaux
+// -------------------------------------------------------------
+.table-wrapper {
+  background-color: $ok-card-bg;
+  border: 1px solid $ok-border;
+  border-radius: 4px;
+  backdrop-filter: blur(10px);
+}
+
+.main-content th,
+.main-content td {
+  background-color: transparent;
+  border-bottom: 1px solid $ok-border-soft;
+  border-left: 1px solid $ok-border-soft;
+}
+
+.main-content th {
+  color: $ok-accent-glow;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  background-color: rgba(139, 58, 98, 0.18);
+}
+
+.main-content th:first-of-type,
+.main-content td:first-of-type {
+  border-left: 0;
+}
+
+.main-content tbody tr:hover td {
+  background-color: rgba(139, 58, 98, 0.1);
+}
+
+// -------------------------------------------------------------
+// Code, citations, images, visionneuse 3D
+// -------------------------------------------------------------
+.main-content :not(pre, figure) > code {
+  color: #f2dbea;
+  background-color: rgba(20, 12, 24, 0.9);
+  border: 1px solid rgba(167, 77, 121, 0.28);
+}
+
+.main-content div.highlighter-rouge,
+.main-content figure.highlight {
+  background-color: #140c18;
+  border: 1px solid rgba(167, 77, 121, 0.25);
+  border-radius: 4px;
+}
+
+.main-content pre,
+.main-content pre.highlight,
+.main-content div.highlighter-rouge code {
+  background-color: transparent;
+  border: 0;
+}
+
+.main-content blockquote {
+  padding: 0.75rem 1rem;
+  color: $ok-text-secondary;
+  background: rgba(139, 58, 98, 0.12);
+  border-left: 3px solid $ok-accent-2;
+  border-radius: 0 4px 4px 0;
+}
+
+.main-content img {
+  border: 1px solid $ok-border;
+  border-radius: 4px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+model-viewer {
+  background-color: #140c18 !important;
+  border: 1px solid $ok-border;
+  border-radius: 4px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+// Mermaid : conteneur discret
+.main-content .language-mermaid {
+  background-color: rgba(37, 21, 40, 0.6);
+  border: 1px solid $ok-border-soft;
+  border-radius: 4px;
+}
+
+// Pied de page du contenu
+#edit-this-page {
+  color: $ok-accent-light;
+  font-size: 0.8rem;
+}
+
+#edit-this-page:hover {
+  color: $ok-accent-glow;
+}

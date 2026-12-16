@@ -13,7 +13,7 @@ Le projet est réalisé en **binôme** dans le cadre du Medieval Challenge (B1).
 | Membre | Compte GitHub |
 |---|---|
 | Eliott Fontenier | [@unstasium](https://github.com/unstasium) |
-| Michael Bolidard | — |
+| Michael Bolidard | Pas de compte GitHub |
 
 ## Organisation
 

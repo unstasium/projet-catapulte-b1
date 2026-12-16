@@ -1,7 +1,7 @@
 # Conception mécanique
 
-- **Document Onshape :** lien de partage à ajouter
-- **Dernier export :** à mettre à jour à chaque export
+- **Document Onshape :** [Assemblage catapulte B1](https://cad.onshape.com/documents/105af3b0f56d46b6999a252b)
+- **Dernier export :** 2026-12-16 (GLB des pièces)
 
 ## Contenu
 

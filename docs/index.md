@@ -12,11 +12,8 @@ Bienvenue sur la documentation de notre **catapulte miniature**, réalisée en b
 L'objectif : concevoir la catapulte en CAO sous **Onshape**, la fabriquer par **découpe laser** et **impression 3D**, puis la tester et la présenter lors du tournoi final.
 
 [Notre repo GitHub]({{ site.gh_edit_repository }}){: .btn .btn-primary .fs-5 .mb-4 .mb-md-0 .mr-2 }
+[Le projet sur Onshape](https://cad.onshape.com/documents/105af3b0f56d46b6999a252b){: .btn .fs-5 .mb-4 .mb-md-0 .mr-2 }
 [Le Medieval Challenge](https://doc.makerspace-amiens.fr/workshops/medieval-challenge/concepts/medieval-challenge/informations/?project=medieval-challenge){: .btn .fs-5 .mb-4 .mb-md-0 }
-
-<!-- Une fois le document Onshape créé, décommenter et remplacer le lien :
-[Notre projet sur Onshape](LIEN_ONSHAPE){: .btn .fs-5 .mb-4 .mb-md-0 }
--->
 
 ## Aperçu de l'assemblage
 
