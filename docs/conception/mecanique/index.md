@@ -3,6 +3,7 @@ layout: default
 title: Mécanique
 parent: Conception
 nav_order: 1
+has_children: true
 ---
 
 # Mécanique
@@ -11,13 +12,11 @@ Vue d'ensemble de la conception mécanique : pièces, assemblages, matériaux et
 
 [Fichiers de CAO]({{ site.gh_edit_repository }}/tree/main/project/mcad){: .btn }
 
-## Pièces
+## Sous-ensembles
 
-| Pièce | Rôle | Matériau | Procédé | Fichier |
-|---|---|---|---|---|
-| Base | Support de la catapulte, fixée au plateau | Contreplaqué 5 mm | Découpe laser | à ajouter |
-| à compléter | | | | |
-
-## Choix de conception
-
-Formes, matériaux, assemblage (vis, axes, encoches, tenons), itérations : ce qui n'a pas marché en v1 et ce qui a été modifié.
+| Sous-ensemble | Rôle | Page |
+|---|---|---|
+| Base | Planche de 170 × 170 mm en contreplaqué 5 mm (découpe laser), fixée au plateau | [Base]({{ '/conception/mecanique/base.html' | relative_url }}) |
+| Supports | Pièces verticales qui maintiennent le canon et définissent l'axe de rotation | [Supports]({{ '/conception/mecanique/supports.html' | relative_url }}) |
+| Canon | Pièce principale qui reçoit et guide le projectile | [Canon]({{ '/conception/mecanique/canon.html' | relative_url }}) |
+| Intérieur du canon | Mécanisme interne du canon | [Intérieur du canon]({{ '/conception/mecanique/interieur-canon.html' | relative_url }}) |

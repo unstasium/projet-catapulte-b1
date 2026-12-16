@@ -22,6 +22,8 @@ L'objectif : concevoir la catapulte en CAO sous **Onshape**, la fabriquer par **
 
 ![Assemblage 3D de la catapulte]({{ '/assets/images/assemblage.png' | relative_url }})
 
+Les [modèles 3D interactifs]({{ '/conception/mecanique/' | relative_url }}) de chaque sous-ensemble (base, supports, canon, intérieur du canon) sont disponibles dans la section Conception.
+
 ## Le projet en bref
 
 | | |
