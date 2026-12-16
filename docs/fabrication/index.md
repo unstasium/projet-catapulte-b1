@@ -24,11 +24,3 @@ La catapulte a été fabriquée au MakerSpace avec deux procédés numériques :
 [Voir la notice de montage]({{ '/fabrication/montage.html' | relative_url }}){: .btn .btn-primary .fs-5 .mb-4 .mb-md-0 .mr-2 }
 [Télécharger les fichiers]({{ '/telechargements.html' | relative_url }}){: .btn .fs-5 .mb-4 .mb-md-0 }
 
-## Photos du prototype
-
-<div class="gallery">
-  <img src="{{ '/assets/images/prototype-1.jpg' | relative_url }}" alt="Prototype de la catapulte - vue de face">
-  <img src="{{ '/assets/images/prototype-2.jpg' | relative_url }}" alt="Prototype de la catapulte - vue de dessus">
-  <img src="{{ '/assets/images/prototype-3.jpg' | relative_url }}" alt="Prototype de la catapulte - vue de côté">
-  <img src="{{ '/assets/images/prototype-4.jpg' | relative_url }}" alt="Prototype de la catapulte - vue de profil">
-</div>

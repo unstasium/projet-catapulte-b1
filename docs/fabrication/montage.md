@@ -7,7 +7,7 @@ nav_order: 2
 
 # Notice de montage
 
-Cette notice décrit l'assemblage de la catapulte à partir des pièces fabriquées (découpe laser et impression 3D). Les photos correspondent au prototype assemblé.
+Cette notice décrit l'assemblage de la catapulte à partir des pièces fabriquées (découpe laser et impression 3D).
 
 ## Pièces nécessaires
 
@@ -31,11 +31,6 @@ Vérifier les dimensions des pièces et ébavurer les pièces imprimées si néc
 
 Placer la plaque centrale (154 × 154 × 3 mm) sur le plateau (170 × 170 × 5 mm), centrée : le bord du plateau reste visible tout autour.
 
-<figure class="photo">
-  <img src="{{ '/assets/images/prototype-1.jpg' | relative_url }}" alt="Base du prototype : plateau et plaque centrale" loading="lazy">
-  <figcaption>Le plateau et la plaque centrale posée dessus.</figcaption>
-</figure>
-
 ### 3. Mettre l'intérieur du canon en place
 
 Insérer l'intérieur du canon (23 × 23 × 48 mm) dans le canon.
@@ -44,23 +39,13 @@ Insérer l'intérieur du canon (23 × 23 × 48 mm) dans le canon.
 
 Placer les deux supports face à face sur la plaque centrale, puis les fixer avec deux vis chacun.
 
-<figure class="photo">
-  <img src="{{ '/assets/images/prototype-4.jpg' | relative_url }}" alt="Support vissé sur la plaque centrale" loading="lazy">
-  <figcaption>Le pied du support fixé par deux vis sur la plaque centrale.</figcaption>
-</figure>
-
 ### 5. Monter le canon entre les supports
 
 Positionner le canon entre les deux supports, puis engager l'axe (broche à tête moletée) dans les supports et le canon.
 
-<figure class="photo">
-  <img src="{{ '/assets/images/prototype-2.jpg' | relative_url }}" alt="Axe à tête moletée et corde en place sur le prototype" loading="lazy">
-  <figcaption>L'axe à tête moletée et la corde une fois le canon en place.</figcaption>
-</figure>
-
 ### 6. Installer la corde
 
-Passer la corde de 50 cm dans le mécanisme et réaliser les nœuds comme sur les photos.
+Passer la corde de 50 cm dans le mécanisme et réaliser les nœuds.
 
 ### 7. Vérifier avant le premier tir
 
@@ -69,7 +54,9 @@ Passer la corde de 50 cm dans le mécanisme et réaliser les nœuds comme sur le
 - La corde est correctement nouée.
 - Les tirs s'effectuent uniquement vers la zone de lancement prévue, avec une balle Nerf Rival fournie et après validation d'un encadrant.
 
+## Résultat
+
 <figure class="photo">
-  <img src="{{ '/assets/images/prototype-3.jpg' | relative_url }}" alt="Catapulte assemblée" loading="lazy">
+  <img src="{{ '/assets/images/prototype-1.jpg' | relative_url }}" alt="Catapulte assemblée" loading="lazy">
   <figcaption>La catapulte assemblée.</figcaption>
 </figure>
