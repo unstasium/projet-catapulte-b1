@@ -22,7 +22,6 @@ graph LR
     Energie["Énergie<br>ressort / élastique"] --> Mecanisme
     Corde["Corde de 50 cm"] --> Mecanisme
     Mecanisme --> Projectile["Projectile<br>balle Nerf Rival"]
-    Projectile --> Supports
 ```
 
 - **Base** : plateau en bois de 5 mm découpé au laser (170 × 170 mm) et plaque centrale de 3 mm (154 × 154 mm).
