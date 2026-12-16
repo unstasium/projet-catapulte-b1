@@ -1,6 +1,6 @@
 ---
 layout: default
-nav_order: 5
+nav_order: 4
 title: Conception
 has_children: true
 ---
@@ -9,26 +9,17 @@ has_children: true
 
 ![Assemblage 3D de la catapulte]({{ '/assets/images/assemblage.png' | relative_url }})
 
-## Architecture globale
+## Vue d'ensemble
 
-La catapulte est découpée en quatre sous-ensembles :
+La catapulte est composée de quatre sous-ensembles mécaniques :
 
-```mermaid
-graph LR
-    Base["Base<br>170 × 170 mm"] --> Supports["Supports (×2)"]
-    Supports --> Axe["Axe de rotation"]
-    Axe --> Canon["Canon"]
-    Canon --> Mecanisme["Intérieur du canon<br>bloc coulissant + tige"]
-    Energie["Énergie<br>ressort / élastique"] --> Mecanisme
-    Corde["Corde de 50 cm"] --> Mecanisme
-    Mecanisme --> Projectile["Projectile<br>balle Nerf Rival"]
-```
+| Sous-ensemble | Rôle | Page |
+|---|---|---|
+| Base | Plateau en contreplaqué découpé au laser (170 × 170 × 5 mm) et plaque centrale (154 × 154 × 3 mm) qui reçoit les supports | [Base]({{ '/conception/mecanique/base.html' | relative_url }}) |
+| Supports | Deux pièces imprimées en 3D, fixées par deux vis chacune, qui maintiennent le canon | [Supports]({{ '/conception/mecanique/supports.html' | relative_url }}) |
+| Canon | Pièce principale imprimée en 3D, montée entre les deux supports | [Canon]({{ '/conception/mecanique/canon.html' | relative_url }}) |
+| Intérieur du canon | Pièce imprimée en 3D placée à l'intérieur du canon | [Intérieur du canon]({{ '/conception/mecanique/interieur-canon.html' | relative_url }}) |
 
-- **Base** : plateau en bois de 5 mm découpé au laser (170 × 170 mm) et plaque centrale de 3 mm (154 × 154 mm).
-- **Supports** : deux pièces verticales (50 × 105 mm) fixées sur la base, qui maintiennent le canon et portent l'axe de rotation.
-- **Canon** : pièce principale (82 × 30 × 150 mm) qui reçoit la balle et le mécanisme intérieur.
-- **Intérieur du canon** : bloc coulissant (23 × 23 × 48 mm) avec tige de poussée, qui comprime l'élément élastique et pousse le projectile.
+## Modèles 3D et fichiers
 
-## Sous-ensembles
-
-- [Mécanique]({{ '/conception/mecanique/' | relative_url }}) : détail de chaque pièce, modèles 3D et procédés de fabrication.
+Chaque sous-ensemble dispose d'un **modèle 3D interactif** sur sa page. Les fichiers `.glb` correspondants sont à télécharger dans la section [Téléchargements]({{ '/telechargements.html' | relative_url }}).

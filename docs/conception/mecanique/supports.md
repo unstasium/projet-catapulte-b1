@@ -10,7 +10,7 @@ nav_order: 3
 
 ## Rôle
 
-Pièces verticales fixées sur la base qui maintiennent le canon et définissent l'axe de rotation (axes définis et rigides, exigence du cahier des charges). Le canon est ainsi tenu des deux côtés.
+Les deux supports sont des pièces imprimées en 3D, fixées sur la plaque centrale par deux vis chacun. Ils maintiennent le canon de part et d'autre.
 
 ## Modèle 3D
 
@@ -22,14 +22,13 @@ Pièces verticales fixées sur la base qui maintiennent le canon et définissent
 
 {% include model3d.html src="assets/models/supports-2.glb" alt="Support de la catapulte - partie 2" %}
 
-## Conception et fabrication
+## Fabrication
 
 | Caractéristique | Valeur |
 |---|---|
 | Dimensions (une pièce) | 50 × 105 mm (hauteur 105 mm) |
-| Quantité | 2 supports |
-| Fixation sur la base | Pied vissé sur la plaque centrale |
-| Liaison avec le canon | Alésage pour le passage de l'axe de rotation |
+| Quantité | 2 |
+| Fixation | 2 vis par support sur la plaque centrale |
 | Procédé | Impression 3D |
 
-Le détail des pièces (partie 1 et partie 2) et leur symétrie sont visibles sur les modèles 3D ci-dessus.
+Les fichiers 3D sont disponibles dans la section [Téléchargements]({{ '/telechargements.html' | relative_url }}).

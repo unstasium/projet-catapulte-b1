@@ -4,7 +4,8 @@ Catapulte miniature conçue en binôme (CAO Onshape, découpe laser et impressio
 
 - **Documentation :** [unstasium.github.io/projet-catapulte-b1](https://unstasium.github.io/projet-catapulte-b1/) (sources dans [`docs/`](docs/))
 - **CAO Onshape :** [Assemblage catapulte B1](https://cad.onshape.com/documents/105af3b0f56d46b6999a252b)
-- **Fichiers du projet :** [`project/`](project/) (CAO, fichiers d'impression 3D et de découpe laser)
+- **Téléchargements :** [archive complète du projet](https://github.com/unstasium/projet-catapulte-b1/archive/refs/heads/main.zip)
+- **Notice de montage :** [fabrication/montage](https://unstasium.github.io/projet-catapulte-b1/fabrication/montage.html)
 
 ## Équipe
 
@@ -15,5 +16,4 @@ Catapulte miniature conçue en binôme (CAO Onshape, découpe laser et impressio
 
 | Dossier | Contenu |
 |---|---|
-| `docs/` | Site de documentation Jekyll (publié sur GitHub Pages) |
-| `project/mcad/` | Fichiers de conception mécanique : export STEP, impression 3D, découpe laser |
+| `docs/` | Site de documentation Jekyll (publié sur GitHub Pages) : pages, modèles 3D `.glb`, photos |

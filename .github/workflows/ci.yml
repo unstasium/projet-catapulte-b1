@@ -40,7 +40,7 @@ jobs:
         uses: actions/checkout@v7
       - name: Blocs "À modifier" / "À supprimer" restants
         run: |
-          grep -rnE '^\{: *\.a_(modifier|supprimer) *\}|\*\*À (modifier|supprimer)\*\*' docs project README.md --include='*.md' | sort -t: -k1,1 -k2,2n > marqueurs.txt || true
+          grep -rnE '^\{: *\.a_(modifier|supprimer) *\}|\*\*À (modifier|supprimer)\*\*' docs README.md --include='*.md' | sort -t: -k1,1 -k2,2n > marqueurs.txt || true
           while IFS=: read -r fichier ligne texte; do
             case "$texte" in
               *supprimer*) echo "::warning file=$fichier,line=$ligne::Bloc « À supprimer » encore présent" ;;
