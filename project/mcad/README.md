@@ -1,22 +1,22 @@
 # Conception mécanique
 
-- **Document Onshape :** à compléter (lien de partage)
-- **Dernier export :** à compléter (AAAA-MM-JJ)
+- **Document Onshape :** lien de partage à ajouter
+- **Dernier export :** à mettre à jour à chaque export
 
 ## Contenu
 
 | Fichier / dossier | Contenu |
 |---|---|
-| `projet.step` | Export STEP de l'assemblage complet (à ajouter) |
-| [`3d-print/`](3d-print/) | Fichiers pour l'impression 3D |
-| [`laser-cutting/`](laser-cutting/) | Fichiers pour la découpe laser |
+| [`3d-print/`](3d-print/) | Fichiers pour l'impression 3D (supports, canon, intérieur du canon) |
+| [`laser-cutting/`](laser-cutting/) | Fichiers pour la découpe laser (plateau et plaque centrale de la base) |
+| `projet.step` | Export STEP de l'assemblage complet (à exporter depuis Onshape) |
 
-Le modèle 3D affiché sur le site (`.glb`) ne va pas ici mais dans `docs/assets/models/`.
+Le modèle 3D affiché sur le site (`.glb`) va dans `docs/assets/models/`.
 
 ## Exporter depuis Onshape
 
-- **STEP :** clic droit sur l'onglet de l'assemblage > Exporter > format STEP, à enregistrer ici sous `projet.step`.
-- **GLB (pour le site) :** même menu, format GLB, à enregistrer dans `docs/assets/models/`.
+- **Assemblage complet (GLB pour le site) :** clic droit sur l'onglet de l'assemblage > Exporter l'assemblage > format GLB, à enregistrer dans `docs/assets/models/`.
+- **STEP :** même menu, format STEP, à enregistrer ici sous `projet.step`.
 - **DXF (pour la découpe laser) :** clic droit sur la pièce ou l'esquisse > Exporter > DXF, à enregistrer dans `laser-cutting/`.
 - **STL (pour l'impression 3D) :** clic droit sur la pièce > Exporter > STL, à enregistrer dans `3d-print/`.
 

@@ -7,8 +7,8 @@ Catapulte miniature conçue en binôme (CAO Onshape, découpe laser et impressio
 
 ## Équipe
 
-- Eliott ([@unstasium](https://github.com/unstasium))
-- Michael
+- Eliott Fontenier ([@unstasium](https://github.com/unstasium))
+- Michael Bolidard
 
 ## Structure du repo
 

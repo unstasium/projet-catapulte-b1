@@ -14,9 +14,9 @@ Vue d'ensemble de la conception mécanique : pièces, assemblages, matériaux et
 
 ## Sous-ensembles
 
-| Sous-ensemble | Rôle | Page |
-|---|---|---|
-| Base | Planche de 170 × 170 mm en contreplaqué 5 mm (découpe laser), fixée au plateau | [Base]({{ '/conception/mecanique/base.html' | relative_url }}) |
-| Supports | Pièces verticales qui maintiennent le canon et définissent l'axe de rotation | [Supports]({{ '/conception/mecanique/supports.html' | relative_url }}) |
-| Canon | Pièce principale qui reçoit et guide le projectile | [Canon]({{ '/conception/mecanique/canon.html' | relative_url }}) |
-| Intérieur du canon | Mécanisme interne du canon | [Intérieur du canon]({{ '/conception/mecanique/interieur-canon.html' | relative_url }}) |
+| Sous-ensemble | Dimensions | Rôle | Procédé | Page |
+|---|---|---|---|---|
+| Base | Plateau 170 × 170 × 5 mm + plaque centrale 154 × 154 × 3 mm | Support de l'ensemble, posée sur le support à rail | Découpe laser | [Base]({{ '/conception/mecanique/base.html' | relative_url }}) |
+| Supports | 2 × (50 × 105 mm) | Maintiennent le canon et définissent l'axe de rotation | Impression 3D | [Supports]({{ '/conception/mecanique/supports.html' | relative_url }}) |
+| Canon | 82 × 30 × 150 mm | Reçoit et guide le projectile | Impression 3D | [Canon]({{ '/conception/mecanique/canon.html' | relative_url }}) |
+| Intérieur du canon | 23 × 23 × 48 mm | Bloc coulissant avec tige de poussée | Impression 3D | [Intérieur du canon]({{ '/conception/mecanique/interieur-canon.html' | relative_url }}) |

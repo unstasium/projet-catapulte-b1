@@ -29,7 +29,7 @@ Les [modèles 3D interactifs]({{ '/conception/mecanique/' | relative_url }}) de 
 | | |
 |---|---|
 | **Cadre** | Medieval Challenge — MakerSpace UniLaSalle Amiens |
-| **Équipe** | Eliott et Michael (binôme B1) |
+| **Équipe** | Eliott Fontenier et Michael Bolidard (binôme B1) |
 | **Organisation** | 5 séances de projet (15 h) + 1 séance finale de tournoi (3 h) |
 | **Outils** | Onshape (CAO), découpe laser, impression 3D |
 
